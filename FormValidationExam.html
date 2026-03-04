@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h1>Registration Form</h1>
+
+<form id="registrationForm">
+
+    <label>Full Name</label><br>
+    <input type="text" id="fullName"><br><br>
+
+    <label>Date of Birth</label><br>
+    <input type="date" id="dob"><br><br>
+
+    <label>Gender</label><br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+    <label>Religion</label><br>
+    <select id="religion">
+        <option value="">-- Select Religion --</option>
+        <option>Islam</option>
+        <option>Christian</option>
+        <option>Catholic</option>
+        <option>Hindu</option>
+        <option>Buddhist</option>
+    </select>
+    <br><br>
+
+    <label>How did you get information about SMK Telkom Malang?</label><br>
+    <input type="checkbox" name="info" value="Brochure"> Brochure<br>
+    <input type="checkbox" name="info" value="Newspaper"> Newspaper<br>
+    <input type="checkbox" name="info" value="Banner"> Banner<br>
+    <input type="checkbox" name="info" value="Website"> Website<br>
+    <input type="checkbox" name="info" value="Friend"> Friend
+    <br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Cancel</button>
+
+</form>
+
+<br>
+
+<div id="message"></div>
+<div id="summary"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
